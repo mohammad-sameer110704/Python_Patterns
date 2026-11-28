@@ -1,4 +1,8 @@
-
+      *
+     * *
+    * * *
+   * * * *
+  * * * * *
 def pattern7(n):
     if n < 0 :
         return print("Invalid Input ,Enter a number greater than 0 ")
