@@ -1,8 +1,8 @@
-1 2 3 4 5 
-1 2 3 4 
-1 2 3 
-1 2 
-1 
+# 1 2 3 4 5 
+# 1 2 3 4 
+# 1 2 3 
+# 1 2 
+# 1 
 def pattern6(n):
     if n < 1 :
             return print("Invalid Input ,Enter a number greater than 0 ")
