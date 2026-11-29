@@ -1,3 +1,4 @@
+
 def pattern11(n):
     if n < 1 :
         return print("Invalid input, Enter a number greater than 0 ")
