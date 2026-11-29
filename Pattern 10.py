@@ -1,8 +1,8 @@
-* * * * * 
-* * * * 
-* * * 
-* * 
-*
+# * * * * * 
+# * * * * 
+# * * * 
+# * * 
+# *
 def pattern10(n):
     if n < 0 :
         return print("Invalid input, Enter a number greater then 0 ")
