@@ -7,14 +7,12 @@ def pattern12(n):
     for i in range(1,n+1):
         for j in range(1,i+1):
             print(j,end="")
-        print((n-i)*" ")
-    for i in range(1,n+1):
-        print((n-i)*" ")
-        j = i
-        while(j > 0):
+        print((n-i)*" ",end="")
+        print(" "*(n-i),end="")
+        for j in range(1,i+1):
             print(j,end="")
-            j -=1
-        print("")
+        print((n-i)*" ")
+       
 
         
        
