@@ -11,5 +11,5 @@ def pattern12(n):
         for j in range(1,i+1):
             print(j,end="")     
         print("")
-n = int(input("Enter a number"))
+n = int(input("Enter a number :"))
 pattern12(n)
