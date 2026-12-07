@@ -9,6 +9,7 @@ def pattern12(n):
             print(j,end="")
         print("0"*(n-i),end="")
         for j in range(1,i+1):
+            print("0"*(n-i),end="")
             print(j,end="")     
         print("")
 n = int(input("Enter a number :"))
