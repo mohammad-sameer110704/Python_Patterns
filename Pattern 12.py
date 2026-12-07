@@ -8,9 +8,7 @@ def pattern12(n):
 
     for i in range(1, n + 1):
         left = ""
-        for j in range(1, i + 1):
-            left += str(j)
-        right = ""
+        
        
 n = int(input("Enter a number :"))
 pattern12(n)
