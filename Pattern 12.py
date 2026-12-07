@@ -6,8 +6,6 @@
 def pattern12(n):
     width = n * 4  # Controls spacing between left and right halves
 
-    for i in range(1, n + 1):
-        left = ""
         
        
 n = int(input("Enter a number :"))
