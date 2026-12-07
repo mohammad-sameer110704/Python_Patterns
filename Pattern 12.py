@@ -11,9 +11,6 @@ def pattern12(n):
         for j in range(1, i + 1):
             left += str(j)
         right = ""
-        for j in range(i, 0, -1):
-            right += str(j)
-
-        print(left.ljust(width) + right)
+       
 n = int(input("Enter a number :"))
 pattern12(n)
