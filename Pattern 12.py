@@ -10,8 +10,11 @@ def pattern12(n):
         print((n-i)*" ")
     for i in range(1,n+1):
         print((n-i)*" ")
-        
-
+        j = i
+        while(j > 0):
+            print(j,end="")
+            j -=1
+        print("")
 
         
        
