@@ -3,4 +3,5 @@
 # 123    321
 # 1234  4321
 # 1234554321
-def Pattern
+def pattern12(n):
+    pass
